@@ -11,15 +11,15 @@
 	"dependencies": {
 		"@filtron/core": "workspace:*",
 		"@filtron/js": "workspace:*",
-		"@pierre/highlights": "0.2.0"
+		"@pierre/highlights": "0.7.0"
 	},
 	"devDependencies": {
-		"@iconscout/unicons": "4.2.0",
+		"@iconscout/unicons": "4.3.1",
 		"@types/bun": "catalog:",
-		"wrangler": "4.151.1"
+		"wrangler": "4.176.0"
 	},
 	"engines": {
 		"bun": ">=1.2.19"
 	},
-	"packageManager": "bun@1.3.14"
+	"packageManager": "bun@1.5.0"
 }

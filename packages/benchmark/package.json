@@ -54,7 +54,7 @@
 		"@filtron/js": "workspace:*",
 		"@filtron/sql": "workspace:*",
 		"@types/bun": "catalog:",
-		"tinybench": "6.2.5"
+		"tinybench": "6.2.6"
 	},
 	"peerDependencies": {
 		"typescript": "catalog:"

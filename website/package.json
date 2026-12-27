@@ -14,7 +14,7 @@
 		"@pierre/highlights": "0.7.0"
 	},
 	"devDependencies": {
-		"@iconscout/unicons": "4.3.1",
+		"@iconscout/unicons": "4.4.0",
 		"@types/bun": "catalog:",
 		"wrangler": "4.176.0"
 	},

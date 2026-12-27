@@ -16,7 +16,7 @@
 	"devDependencies": {
 		"@iconscout/unicons": "4.3.1",
 		"@types/bun": "catalog:",
-		"wrangler": "4.176.0"
+		"wrangler": "4.177.0"
 	},
 	"engines": {
 		"bun": ">=1.2.19"
